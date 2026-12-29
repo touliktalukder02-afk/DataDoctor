@@ -1,0 +1,60 @@
+﻿data_row,csv_line_note,column_or_scope,category,why
+4,"Data row index, excluding header; multiline fields shift physical line numbering",email,missing,Blank contact email
+9,"Data row index, excluding header; multiline fields shift physical line numbering",amount,missing,Blank amount
+12,"Data row index, excluding header; multiline fields shift physical line numbering",quantity,whitespace_missing,Whitespace-only quantity
+15,"Data row index, excluding header; multiline fields shift physical line numbering",country,missing,Blank country
+19,"Data row index, excluding header; multiline fields shift physical line numbering",amount,domain_rule,Negative charge: requires business clarification (refund may be stored separately)
+22,"Data row index, excluding header; multiline fields shift physical line numbering",quantity,domain_rule,Zero quantity for a paid order
+25,"Data row index, excluding header; multiline fields shift physical line numbering",quantity,type_mismatch,Number expressed as text
+28,"Data row index, excluding header; multiline fields shift physical line numbering",amount,format_ambiguity,Thousands separator might break numeric inference
+29,"Data row index, excluding header; multiline fields shift physical line numbering",amount,format_ambiguity,European decimal/thousands convention
+32,"Data row index, excluding header; multiline fields shift physical line numbering",amount,format_ambiguity,Currency symbol embedded in numeric field
+34,"Data row index, excluding header; multiline fields shift physical line numbering",amount,type_mismatch,Non-finite numeric token
+36,"Data row index, excluding header; multiline fields shift physical line numbering",amount,type_mismatch,Non-finite numeric token
+38,"Data row index, excluding header; multiline fields shift physical line numbering",amount,outlier_candidate,Extreme high value may still be a legitimate enterprise purchase
+41,"Data row index, excluding header; multiline fields shift physical line numbering",email,invalid_format,Invalid email syntax
+44,"Data row index, excluding header; multiline fields shift physical line numbering",email,invalid_format,Consecutive dots in email local part
+46,"Data row index, excluding header; multiline fields shift physical line numbering",phone,invalid_format,Too short for expected locale
+48,"Data row index, excluding header; multiline fields shift physical line numbering",phone,suspicious_format,Syntactically plausible yet likely placeholder
+50,"Data row index, excluding header; multiline fields shift physical line numbering",country,normalization,Country name vs ISO code
+51,"Data row index, excluding header; multiline fields shift physical line numbering",country,normalization,Three-letter code vs two-letter code
+52,"Data row index, excluding header; multiline fields shift physical line numbering",country,normalization,Case and trailing whitespace
+53,"Data row index, excluding header; multiline fields shift physical line numbering",country,legitimate_variation,Valid different country: should not be flagged as wrong
+55,"Data row index, excluding header; multiline fields shift physical line numbering",status,normalization,Status casing
+56,"Data row index, excluding header; multiline fields shift physical line numbering",status,normalization,Whitespace around status
+57,"Data row index, excluding header; multiline fields shift physical line numbering",status,possible_typo,Status typo
+58,"Data row index, excluding header; multiline fields shift physical line numbering",status,domain_unknown,New category may be valid; not automatically incorrect
+60,"Data row index, excluding header; multiline fields shift physical line numbering",signup_date,date_ambiguity,Day-first date format
+62,"Data row index, excluding header; multiline fields shift physical line numbering",signup_date,date_ambiguity,Ambiguous day/month
+64,"Data row index, excluding header; multiline fields shift physical line numbering",signup_date,invalid_date,2025 is not a leap year
+66,"Data row index, excluding header; multiline fields shift physical line numbering",order_date,chronology,Future order relative to 2026-12-29 test date
+68,"Data row index, excluding header; multiline fields shift physical line numbering",signup_date,chronology,Signup after original order date
+70,"Data row index, excluding header; multiline fields shift physical line numbering",order_date,invalid_date,Unparseable order date
+71,"Data row index, excluding header; multiline fields shift physical line numbering",order_date,missing,Blank order date
+72,"Data row index, excluding header; multiline fields shift physical line numbering",record_id,duplicate_identifier,Reused transaction ID but other fields differ
+75,"Data row index, excluding header; multiline fields shift physical line numbering",customer_id,referential_unknown,Unrecognized ID; cannot confirm without customer master
+77,"Data row index, excluding header; multiline fields shift physical line numbering",full_name,normalization,Extra internal and surrounding whitespace
+79,"Data row index, excluding header; multiline fields shift physical line numbering",full_name,legitimate_unicode,Legitimate non-ASCII name
+80,"Data row index, excluding header; multiline fields shift physical line numbering",full_name,legitimate_unicode,Legitimate CJK name
+81,"Data row index, excluding header; multiline fields shift physical line numbering",full_name,legitimate_punctuation,Name contains comma and curly apostrophe; CSV quoting matters
+82,"Data row index, excluding header; multiline fields shift physical line numbering",notes,csv_multiline,Quoted CSV field with embedded newline
+84,"Data row index, excluding header; multiline fields shift physical line numbering",notes,security_csv_formula,Formula-looking CSV content: quote/escape before spreadsheet export
+85,"Data row index, excluding header; multiline fields shift physical line numbering",notes,security_csv_formula,Formula-looking content; never execute in spreadsheet
+86,"Data row index, excluding header; multiline fields shift physical line numbering",notes,security_html,"Display as text, not HTML"
+87,"Data row index, excluding header; multiline fields shift physical line numbering",notes,security_csv_formula,Formula-looking content; no spreadsheet evaluation
+89,"Data row index, excluding header; multiline fields shift physical line numbering",amount,edge_valid,A zero-charge/free item may be valid
+90,"Data row index, excluding header; multiline fields shift physical line numbering",amount,edge_valid,Small positive amount may be valid
+93,"Data row index, excluding header; multiline fields shift physical line numbering",product_sku,normalization,SKU case variation
+94,"Data row index, excluding header; multiline fields shift physical line numbering",product_sku,domain_unknown,"Unknown SKU, requires reference catalog"
+96,"Data row index, excluding header; multiline fields shift physical line numbering",email,edge_valid,Plus-alias email is valid
+98,"Data row index, excluding header; multiline fields shift physical line numbering",email,edge_valid,Multi-part top-level domain is valid
+100,"Data row index, excluding header; multiline fields shift physical line numbering",quantity,outlier_candidate,Unusually high quantity needs review not deletion
+102,"Data row index, excluding header; multiline fields shift physical line numbering",notes,normalization,Whitespace in note
+104,"Data row index, excluding header; multiline fields shift physical line numbering",status,missing_token,Literal NULL as text may mean missing
+105,"Data row index, excluding header; multiline fields shift physical line numbering",amount,missing_token,Missing token in numeric column
+107,"Data row index, excluding header; multiline fields shift physical line numbering",notes,legitimate_unicode,Unicode content should survive round trip
+109,"Data row index, excluding header; multiline fields shift physical line numbering",notes,csv_quoting,CSV quoting required
+112,"Data row index, excluding header; multiline fields shift physical line numbering",entire row,exact_duplicate,Entire record duplicated
+115,"Data row index, excluding header; multiline fields shift physical line numbering",all except record_id,near_duplicate,Duplicate-looking record requires business context
+117,"Data row index, excluding header; multiline fields shift physical line numbering",notes,csv_multiline,CRLF embedded in quoted field
+118,"Data row index, excluding header; multiline fields shift physical line numbering",notes,csv_quoting,Semicolon and tab inside CSV field
