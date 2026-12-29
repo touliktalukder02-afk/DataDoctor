@@ -46,4 +46,4 @@ The optional `browser-test.cjs` needs a separately installed `playwright` packag
 
 ## Static hosting
 
-Deploy the root `index.html` to Netlify Drop, GitHub Pages or Cloudflare Pages. No build step is required. The project is **not yet pushed to GitHub or live-hosted**; release publishing is a separate authorized action.
+Deploy the root `index.html` to Netlify Drop, GitHub Pages or Cloudflare Pages. No build step is required. The project is published at https://github.com/touliktalukder02-afk/DataDoctor. Netlify deployment is optional and must be verified separately.
